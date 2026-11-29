@@ -124,17 +124,6 @@ Escolha uma opção: 3
 
 ---
 
-## Melhorias Futuras (Sugestões)
-
-- [ ] Adicionar prioridade às tarefas (baixa, média, alta)
-- [ ] Implementar datas de vencimento (due date)
-- [ ] Permitir edição do status via linha de comando direta (argumentos)
-- [ ] Adicionar cores ao output no terminal (ex: `colorama`)
-- [ ] Criar testes unitários
-- [ ] Empacotar como CLI instalável com `pip` (`pyproject.toml` + `entry_points`)
-
----
-
 ## Licença
 
 Este projeto é de uso livre para fins educacionais e pessoais.
