@@ -6,12 +6,12 @@ Um gerenciador de tarefas simples e leve executado via linha de comando (CLI), d
 
 ## Funcionalidades
 
-- ✅ **Adicionar tarefas** – Cria uma nova tarefa com descrição, status inicial "todo" e timestamps de criação/atualização
-- ✏️ **Editar tarefas** – Altera a descrição de uma tarefa existente
-- 🗑️ **Excluir tarefas** – Remove uma tarefa pelo ID
-- 🔄 **Alterar status** – Muda o status entre: `todo`, `in-progress`, `done`
-- 📋 **Listar tarefas** – Exibe todas as tarefas ou filtra por status
-- 💾 **Persistência em JSON** – Dados salvos automaticamente em `tasks.json`
+- **Adicionar tarefas** – Cria uma nova tarefa com descrição, status inicial "todo" e timestamps de criação/atualização
+- **Editar tarefas** – Altera a descrição de uma tarefa existente
+- **Excluir tarefas** – Remove uma tarefa pelo ID
+- **Alterar status** – Muda o status entre: `todo`, `in-progress`, `done`
+- **Listar tarefas** – Exibe todas as tarefas ou filtra por status
+- **Persistência em JSON** – Dados salvos automaticamente em `tasks.json`
 
 ---
 
