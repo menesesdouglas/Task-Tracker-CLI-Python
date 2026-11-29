@@ -144,3 +144,4 @@ Este projeto é de uso livre para fins educacionais e pessoais.
 ## Autor
 
 Desenvolvido como parte do roadmap de estudos em Python.
+Utilizado Roadmap.sh para ter a ideia do projeto: https://roadmap.sh/projects/task-tracker
